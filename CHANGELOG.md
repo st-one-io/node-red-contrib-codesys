@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.2
+- `@protocols/codesys-v2` is now a regular dependency (was optional), so the bundled library is kept when installed through flowman/nodeman (fixes `MODULE_NOT_FOUND`)
+
 ## 0.3.0
 - Package renamed from `node-red-contrib-codesys-v2` to `node-red-contrib-codesys`, restructured (`red/codesys.js`, `red/codesys.html`, `red/locales/en-US/codesys.json`)
 - Editor and messages in English
